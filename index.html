@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>黃怡瑄（HUANG, I-HSUAN）— 個人線上 CV</title>
+    <!-- Google Fonts: Chiron, GoRound TC, Noto Sans TC -->
+    <link href="https://fonts.googleapis.com/css2?family=Chiron&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Go+Round+TC&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Tailwind Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+              colors: {
+                accent: '#005792',
+                muted: '#475569',
+                bg: '#F7FBFC',
+                card: '#79c2d0'
+            },
+            fontFamily: {
+              chiron: ['Chiron', 'GoRound TC', 'Noto Sans TC', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Font Awesome (CDN, no integrity to avoid mismatch when viewing locally) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+    <!-- Local styles -->
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="font-chiron bg-bg text-muted p-8 pt-28">
+
+  <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-sm bg-card/60 shadow-sm py-4">
+    <div class="max-w-4xl mx-auto px-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <a href="#home" class="logo-circle" role="img" aria-label="怡瑄 logo">怡瑄</a>
+        <div class="hidden sm:flex gap-4 push-right-8-5cm">
+          <a href="#home" class="hover:text-accent">首頁</a>
+          <a href="#bio" class="hover:text-accent">自傳</a>
+          <a href="#education" class="hover:text-accent">學歷</a>
+          <a href="#clubs" class="hover:text-accent">社團</a>
+          <a href="#activities" class="hover:text-accent">活動</a>
+          <a href="#certs" class="hover:text-accent">證照</a>
+          <a href="#awards" class="hover:text-accent">獲獎</a>
+          <a href="#contact" class="hover:text-accent">聯絡方式</a>
+        </div>
+      </div>
+      <div class="sm:hidden">
+        <button id="nav-toggle" class="text-accent" aria-expanded="false" aria-controls="mobile-menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="mobile-nav-hidden sm:hidden bg-card/60 mt-4 px-4 py-3 rounded-md">
+      <a href="#home" class="block py-1">首頁</a>
+      <a href="#bio" class="block py-1">自傳</a>
+      <a href="#education" class="block py-1">學歷</a>
+      <a href="#clubs" class="block py-1">社團</a>
+      <a href="#activities" class="block py-1">活動</a>
+      <a href="#certs" class="block py-1">證照</a>
+      <a href="#awards" class="block py-1">獲獎</a>
+      <a href="#contact" class="block py-1">聯絡方式</a>
+    </div>
+  </nav>
+
+  <!-- Hero 段：包含大頭貼與名字/學校資訊（同時作為首頁 #home） -->
+  <section id="home" class="mt-14">
+  <section id="hero" class="mt-4">
+        <div class="max-w-4xl mx-auto px-4">
+          <div class="bg-gradient-to-r from-accent/20 via-card/40 to-bg rounded-2x2 p-8 shadow-lg">
+            <div class="flex flex-col md:flex-row items-center gap-6">
+              <!-- 將大頭貼檔案放在與 index.html 相同資料夾；目前專案內檔名為 avatar.jpg.jpg -->
+              <img src="avatar.jpg.jpg" alt="黃怡瑄大頭貼" class="w-28 h-28 rounded-full object-cover border-2 border-accent/30 bg-card">
+              <div class="text-center md:text-left">
+                <h1 class="text-2xl sm:text-3xl font-bold">黃怡瑄（HUANG, I-HSUAN）</h1>
+                <div class="text-sm text-muted mt-1">弘光科技大學｜智慧科技應用系｜二年級</div>
+                <div class="flex gap-3 mt-3 justify-center md:justify-start">
+                  <span class="bg-card px-3 py-1 rounded-full text-accent text-sm">性別：女</span>
+                  <span class="bg-card px-3 py-1 rounded-full text-accent text-sm">入學年份：2024</span>
+                </div>
+                <p class="text-muted mt-4 max-w-xl">智慧科技應用系二年級，專注於介面設計、資料處理與實作專題。熱衷於將技術應用於實務，改善使用者體驗。</p>
+                <div class="flex justify-center md:justify-start gap-3 mt-4">
+                  <a href="#contact" class="px-4 py-2 bg-accent text-white rounded-md">聯絡我</a>
+                  <a href="#bio" class="px-4 py-2 border border-accent text-accent rounded-md">閱讀自傳</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+        <div class="force-15pt">
+        <section id="bio" class="mb-6 mt-10">
+          <div class="max-w-4xl mx-auto px-4">
+            <div class="border rounded-lg bg-card/50 p-6 shadow-sm bio-13pt">
+              <h2 class="text-xl font-semibold mb-2 section-title-20pt">自傳</h2>
+              <pre class="whitespace-pre-wrap text-sm leading-relaxed text-muted">自小以來，我便對科技與生活之間的連結充滿興趣。從國小第一次接觸電腦，到國高中開始參與相關課程，我逐漸發現自己對科技應用的熱情，並希望未來能透過科技改善人們生活的便利性與效率。因此，在升學選擇上，我毅然決然進入弘光科技大學智慧科技應用系，希望能接受更系統化的訓練，打好技術基礎，為未來的職涯發展奠定根基。
+
+除了課業之外，我也重視在日常生活中培養軟實力，例如溝通能力、時間管理能力與邏輯思考能力。透過團隊合作，我學習如何在不同意見中找到平衡點，讓每成員都能在團隊中發揮價值；透過活動策畫，我訓練自己面對突發狀況時保持冷靜，並找出有效的解決方法。我深信這些能力將在未來的工作場域成為重要的基礎，也能讓我更快速地融入團隊、適應工作節奏。
+
+對我而言，「智慧科技」不僅是一門專業，更是一個能讓我實現自我價值的平台。我期望在未來能將所學應用在智慧生活、智慧服務或人機互動等相關領域，並持續精進自己的專業技術。例如，未來我希望能進一步研究人工智慧應用與介面設計相關領域，希望能打造更貼近人性化、更直覺使用的資訊系統，提升用戶體驗並改善生活品質。
+
+展望未來，我希望能在大學期間繼續累積學習能量，不僅在學業上維持穩定的表現，也希望能參與更多與產業合作的專題或實習，讓自己提早接觸職場模式，並縮短學用落差。我相信只要保持熱情、維持自律並不斷進步，就能一步一步朝著理想前進。智慧科技的未來發展無限，而我也期待能在這條道路上持續探索、突破與成長，成為能用科技改善社會、創造價值的人。</pre>
+            </div>
+          </div>
+        </section>
+
+        <section id="education" class="mb-6">
+          <div class="max-w-4xl mx-auto px-4">
+            <div class="border rounded-lg bg-card/50 p-6 shadow-sm">
+              <h2 class="text-xl font-semibold mb-2 section-title-20pt">學歷</h2>
+              <table class="w-full text-sm">
+                <tbody>
+                  <tr>
+                    <td class="py-1 font-medium align-top">
+                      <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 flex justify-between items-center edu-13pt">
+                        <div class="edu-13pt">國小 臺中市XXXX小學</div>
+                        <div class="edu-13pt text-muted">2012/09–2018/06</div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-1 font-medium align-top">
+                      <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 flex justify-between items-center edu-13pt">
+                        <div class="text-sm edu-13pt">國中 臺中市XXXX中學</div>
+                        <div class="text-sm edu-13pt text-muted">2018/09–2021/06</div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-1 font-medium align-top">
+                      <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 flex justify-between items-center edu-13pt">
+                        <div class="text-sm edu-13pt">高中 XX高級中學 資料處理科</div>
+                        <div class="text-sm edu-13pt text-muted">2021/09–2024/06</div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="py-1 font-medium align-top">
+                      <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 flex justify-between items-center edu-13pt">
+                        <div class="text-sm edu-13pt">大學 弘光科技大學 智慧科技應用系</div>
+                        <div class="text-sm edu-13pt text-muted">2024/09–至今</div>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="clubs" class="mb-6">
+          <div class="max-w-4xl mx-auto px-4">
+            <div class="border rounded-lg bg-card/50 p-6 shadow-sm">
+              <h2 class="text-xl font-semibold mb-4 section-title-20pt">社團經驗（10 筆）</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">智科系學會 — 活動組成員</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">熱舞社 — 行政組</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">吉他社 — 表演組</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">志工服務隊 — 活動支援</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">羽球社 — 一般社員</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">攝影社 — 活動紀錄</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">桌遊社 — 社課助教</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">英語會話社 — 語言活動參與</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">手作工藝社 — 活動協助</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">多媒體創意社 — 企畫組</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="activities" class="mb-6">
+          <div class="max-w-4xl mx-auto px-4">
+            <div class="border rounded-lg bg-card/50 p-6 shadow-sm">
+              <h2 class="text-xl font-semibold mb-4 section-title-20pt">課外活動（15 筆）</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校慶園遊會志工</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">系展作品展示與講解</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">社區服務清潔活動</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校內迎新活動協助</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校內國際交流活動志工</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">程式設計初階比賽參與</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校內運動會工作人員</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">教室環境美化志工</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">科技應用成果發表會助理</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">系上企業參訪活動</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">圖書館志工時數服務</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">系上寒假營隊助教</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">網頁設計線上研習營</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">AI 技術體驗活動</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校外公益路跑活動</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="certs" class="mb-6">
+          <div class="max-w-4xl mx-auto px-4">
+            <div class="border rounded-lg bg-card/50 p-6 shadow-sm">
+              <h2 class="text-xl font-semibold mb-4 section-title-20pt">專業證照（10 張）</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">電腦軟體應用乙級技術士</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">電腦軟體應用丙級技術士</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">會計資訊丙級</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">AI-900</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">TQC Word 實用級</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">TQC PPT 專業級</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">TQC 電子商務 專業級</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">Python 程式設計能力檢定</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">多媒體企劃基礎證照</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">網路概論能力測驗</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="awards" class="mb-6">
+          <div class="max-w-4xl mx-auto px-4">
+            <div class="border rounded-lg bg-card/50 p-6 shadow-sm">
+              <h2 class="text-xl font-semibold mb-4 section-title-20pt">獲獎記錄（20 筆）</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校內程式設計比賽佳作</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">科技應用創意競賽優勝</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">社區志工服務優良獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">系展最佳人氣獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">英語會話活動優秀獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校內資訊應用競賽入選</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">社團優秀幹部獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">攝影社作品入圍</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">運動會服務優良獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校外公益活動協助感謝狀</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">行政組活動表現獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">多媒體作品創作佳作</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">程式初階比賽銅獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">教室美化優勝</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">校園服務績優獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">資訊應用作品入選</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">國際交流活動感謝狀</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">AI 創意挑戰營優秀組</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">實作課程優秀表現獎</div>
+                <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">社團年度奉獻獎</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="mb-6">
+          <div class="max-w-4xl mx-auto px-4">
+            <div class="border rounded-lg bg-card/50 p-6 shadow-sm">
+              <h2 class="text-xl font-semibold mb-2 section-title-20pt">技能標籤</h2>
+              <div class="flex flex-wrap gap-2">
+                <span class="bg-accent/10 px-3 py-1 rounded-full text-sm text-muted edu-13pt">HTML / CSS</span>
+                <span class="bg-accent/10 px-3 py-1 rounded-full text-sm text-muted edu-13pt">JavaScript</span>
+                <span class="bg-accent/10 px-3 py-1 rounded-full text-sm text-muted edu-13pt">Python</span>
+                <span class="bg-accent/10 px-3 py-1 rounded-full text-sm text-muted edu-13pt">Photoshop</span>
+                <span class="bg-accent/10 px-3 py-1 rounded-full text-sm text-muted edu-13pt">Git / GitHub</span>
+                <span class="bg-accent/10 px-3 py-1 rounded-full text-sm text-muted edu-13pt">資料處理</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="mb-6">
+          <div class="max-w-4xl mx-auto px-4">
+            <div class="border rounded-lg bg-card/50 p-6 shadow-sm">
+              <h2 class="text-xl font-semibold mb-2 section-title-20pt">聯絡方式 Contact</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">
+              <a href="tel:09xx-xxx-xx6" class="text-accent flex items-center gap-2" aria-label="電話：09xx-xxx-xx6">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <span>09xx-xxx-xx6</span>
+              </a>
+            </div>
+
+            <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">
+              <a href="mailto:ihsuan.example@gmail.com" class="text-accent flex items-center gap-2" aria-label="電子郵件：hedy950418@gmail.com">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <span>hedy950418@gmail.com</span>
+              </a>
+            </div>
+
+            <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">
+              <a href="https://github.com/U113B036" target="_blank" rel="noopener noreferrer" class="text-accent flex items-center gap-2" aria-label="GitHub  U113B036">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub <span class="ml-3">U113B036</span></span>
+              </a>
+            </div>
+
+            <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">
+              <a href="https://linkedin.com/in/ihsuan-huang" target="_blank" rel="noopener noreferrer" class="text-accent flex items-center gap-2" aria-label="LinkedIn  黃怡瑄">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                <span>LinkedIn <span class="ml-3">黃怡瑄</span></span>
+              </a>
+            </div>
+
+            <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">
+              <a href="https://Facebook.com/in/ihsuan-huang" target="_blank" rel="noopener noreferrer" class="text-accent flex items-center gap-2" aria-label="Facebook  黃怡瑄">
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                <span>Facebook <span class="ml-3">黃怡瑄</span></span>
+              </a>
+            </div>
+
+            <div class="border border-accent/20 bg-card/40 rounded-md px-3 py-2 edu-13pt">
+              <a href="https://Instagram.com/in/yi_shuan_950418" target="_blank" rel="noopener noreferrer" class="text-accent flex items-center gap-2" aria-label="Instagram：yi_shuan_950418">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                <span>Instagram <span class="ml-3">yi_shuan_950418</span></span>
+              </a>
+            </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        </div>
+
+  <script>
+    (function(){
+      const btn = document.getElementById('nav-toggle');
+      const menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', String(!expanded));
+        if (menu.classList.contains('mobile-nav-visible')){
+          menu.classList.remove('mobile-nav-visible');
+          menu.classList.add('mobile-nav-hidden');
+        } else {
+          menu.classList.remove('mobile-nav-hidden');
+          menu.classList.add('mobile-nav-visible');
+        }
+      });
+    })();
+  </script>
+
+  </body>
+</html>
